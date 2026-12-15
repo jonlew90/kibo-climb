@@ -616,6 +616,7 @@ export default function WorksheetHubScreen({ onNavigate, onOpenKiboClubUpgrade, 
             <a href="/blog" onClick={(e) => handleNavigateTo('/blog', e)} className="hover:text-orange-600">Blog</a>
             <a href="/privacy" onClick={(e) => handleNavigateTo('/privacy', e)} className="hover:text-orange-600">Privacy</a>
             <a href="/terms" onClick={(e) => handleNavigateTo('/terms', e)} className="hover:text-orange-600">Terms</a>
+            <a href="https://kibogrid.com" target="_blank" rel="noopener" className="text-orange-600 hover:text-orange-700">Play KiboGrid ↗</a>
           </div>
         </div>
       </footer>

@@ -976,6 +976,7 @@ export function generateWorksheetHtml(worksheet, childName = 'Kibo Climber', rec
     <div style="margin-top: 12px; font-size: 13px; display: flex; flex-wrap: wrap; gap: 14px;">
       <a href="/worksheets" style="color: #ea580c; font-weight: 800; text-decoration: none;">Browse All Worksheets →</a>
       <a href="/${worksheet.subject}" style="color: #0d9488; font-weight: 800; text-decoration: none;">Play Interactive ${subjectLabel} Climb →</a>
+      <a href="https://kibogrid.com" target="_blank" rel="noopener" style="color: #ea580c; font-weight: 800; text-decoration: none;">Play KiboGrid ↗</a>
     </div>
   </section>` : ''}
 

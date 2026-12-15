@@ -2336,6 +2336,16 @@ export default function App() {
           <span className="text-[11px] sm:text-xs font-black tracking-wide truncate">Quests</span>
         </button>
       </div>
+      <div className="w-full text-center pb-1 -mt-0.5">
+        <a
+          href="https://kibogrid.com"
+          target="_blank"
+          rel="noopener"
+          className="inline-flex items-center gap-1 text-[10px] sm:text-[11px] font-bold text-slate-500 hover:text-orange-600 transition-colors"
+        >
+          Play KiboGrid ↗
+        </a>
+      </div>
     </footer>
   );
 
