@@ -98,6 +98,65 @@
   }
 }
 
+/* Safe-area top clearance for topmost app headers (0px on desktop/browser/Android) */
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+}
+
+/* iPadOS / iOS Add-to-Home-Screen PWA (black-translucent + viewport-fit=cover):
+   Ensure top headers clear the status bar and iPadOS multitasking (•••) dots
+   even when WebKit reports env(safe-area-inset-top) as 0px on iPad. */
+html.ios-standalone-pwa {
+  --safe-top: max(env(safe-area-inset-top, 0px), 28px);
+}
+
+.app-viewport-root > header,
+.fixed.inset-0 > header {
+  padding-top: var(--safe-top);
+}
+
+.app-viewport-root > header.h-14,
+.fixed.inset-0 > header.h-14 {
+  height: calc(3.5rem + var(--safe-top));
+}
+
+@media (min-width: 640px) {
+  .app-viewport-root > header.sm\:h-16,
+  .fixed.inset-0 > header.sm\:h-16 {
+    height: calc(4rem + var(--safe-top));
+  }
+}
+
+.fixed.inset-0 > header.py-3 {
+  padding-top: calc(0.75rem + var(--safe-top));
+}
+
+.app-viewport-root > .safe-top-offline-banner {
+  padding-top: calc(0.375rem + var(--safe-top));
+}
+
+.app-viewport-root > .safe-top-offline-banner + header {
+  padding-top: 0;
+}
+
+.app-viewport-root > .safe-top-offline-banner + header.h-14 {
+  height: 3.5rem;
+}
+
+@media (min-width: 640px) {
+  .app-viewport-root > .safe-top-offline-banner + header.sm\:h-16 {
+    height: 4rem;
+  }
+}
+
+.safe-climb-header {
+  padding-top: calc(0.375rem + var(--safe-top));
+}
+
+.app-viewport-root > .safe-top-offline-banner ~ main .safe-climb-header {
+  padding-top: 0.375rem;
+}
+
 /* Compact Viewport Scaling (Height <= 550px) */
 @media (max-height: 550px) {
   .mascot-compact-auto {

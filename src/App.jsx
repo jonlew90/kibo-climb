@@ -2358,7 +2358,7 @@ export default function App() {
       {/* Subject Background Wallpaper */}
       <SubjectWallpaper activeSubject={activeSubject} />
       {isOffline && (
-        <div className="bg-gradient-to-r from-teal-600 via-emerald-600 to-teal-700 text-white border-b border-teal-800 px-3 py-1.5 flex items-center justify-center gap-2 text-xs font-black z-50 shadow-xs">
+        <div className="safe-top-offline-banner bg-gradient-to-r from-teal-600 via-emerald-600 to-teal-700 text-white border-b border-teal-800 px-3 py-1.5 flex items-center justify-center gap-2 text-xs font-black z-50 shadow-xs">
           <WifiOff className="w-3.5 h-3.5 shrink-0" />
           <span>✈️ Offline Practice Active: All climbs work without Wi-Fi. Progress will sync to cloud when connected.</span>
         </div>

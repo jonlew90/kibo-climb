@@ -61,7 +61,7 @@ export default function ClimbHeader({
     : 100;
 
   return (
-    <div ref={headerRef} className="relative w-full max-w-xl mx-auto flex items-center justify-between gap-2 px-2 py-1.5 mb-1 z-30 shrink-0">
+    <div ref={headerRef} className="safe-climb-header relative w-full max-w-xl mx-auto flex items-center justify-between gap-2 px-2 py-1.5 mb-1 z-30 shrink-0">
       {/* Left: Clean Exit / Pause button */}
       <button
         type="button"
